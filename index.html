@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Date Night</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 id="title">Date Night</h1>
+      <p id="subtitle" class="subtitle"></p>
+    </header>
+
+    <section class="progress" aria-label="Progress">
+      <div class="progress-text">
+        <span id="progress-count">0 / 0</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Filter"></nav>
+
+    <section id="list"></section>
+
+    <footer>
+      <button id="reset" class="link-button" type="button">Reset all checkmarks</button>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
