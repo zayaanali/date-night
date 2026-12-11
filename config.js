@@ -100,5 +100,10 @@ window.DATE_NIGHT_CONFIG = {
       title: "Take a picture of us with 2 seasonal drinks at a bar",
       emoji: "🍹",
     },
+    {
+      id: "hair-skin-care",
+      title: "Get some kind of haircare or skincare product",
+      emoji: "🧴",
+    },
   ],
 };
